@@ -1,0 +1,10 @@
+# Helper local — não versionar
+setup-github.sh
+
+# Lixo de SO
+.DS_Store
+Thumbs.db
+
+# Pacotes
+*.zip
+*.skill
